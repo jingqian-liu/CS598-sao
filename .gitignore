@@ -4,3 +4,10 @@
 __pycache__/
 .venv/
 results.bak-*/
+
+# Local Chinese working drafts -- not published
+docs/draft-*-zh.md
+# OS / editor junk
+.DS_Store
+.Rhistory
+docs/.Rhistory
